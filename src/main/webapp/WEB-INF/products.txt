@@ -1,0 +1,3 @@
+album01|Acoustic Sessions|The Sample Band|https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3
+album02|Late Night Drive|The Sample Band|https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3
+album03|Morning Lights|The Sample Band|https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3
